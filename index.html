@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Güney Kebap Haus in Eppstein – Döner, Kebap und mehr.">
+  <title>Güney Kebap Haus | Eppstein</title>
+  <style>
+    :root {
+      --bg:#0b0b0b;
+      --panel:#151515;
+      --red:#b40f17;
+      --gold:#d8a63f;
+      --text:#f7f3eb;
+      --muted:#b9b3aa;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Arial,Helvetica,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1120px;margin:auto;padding:0 22px}
+    nav{
+      position:sticky;top:0;z-index:20;
+      background:rgba(11,11,11,.94);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid #222;
+    }
+    .nav-inner{
+      min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px
+    }
+    .brand{font-weight:800;letter-spacing:.5px}
+    .brand span{color:var(--red)}
+    .links{display:flex;gap:18px;font-size:14px;color:#ddd}
+    .hero{
+      min-height:78vh;
+      display:grid;place-items:center;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+      background:
+        radial-gradient(circle at 50% 10%, rgba(180,15,23,.22), transparent 36%),
+        linear-gradient(180deg,#111 0%,#090909 100%);
+    }
+    .hero:after{
+      content:"";
+      position:absolute;inset:auto 0 0;height:180px;
+      background:linear-gradient(transparent,var(--bg));
+      pointer-events:none;
+    }
+    .hero-content{position:relative;z-index:2;padding:70px 22px}
+    .logo{
+      width:min(360px,78vw);
+      height:auto;
+      filter:drop-shadow(0 22px 40px rgba(0,0,0,.55));
+      margin-bottom:16px;
+    }
+    .eyebrow{
+      color:var(--gold);text-transform:uppercase;letter-spacing:3px;
+      font-size:13px;font-weight:700
+    }
+    h1{font-size:clamp(36px,7vw,76px);line-height:.98;margin:10px 0 14px}
+    .lead{max-width:700px;margin:0 auto 28px;color:#d4cec5;font-size:18px}
+    .buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{
+      padding:13px 20px;border-radius:999px;font-weight:700;
+      border:1px solid #333;display:inline-block
+    }
+    .btn.primary{background:var(--red);border-color:var(--red)}
+    .btn.secondary{background:#171717}
+    section{padding:76px 0}
+    .section-title{text-align:center;margin-bottom:36px}
+    .section-title h2{font-size:34px;margin:0 0 8px}
+    .section-title p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{
+      background:var(--panel);border:1px solid #252525;border-radius:20px;
+      padding:26px;
+    }
+    .card h3{margin:0 0 8px}
+    .card p{margin:0;color:var(--muted)}
+    .menu-card strong{display:block;color:var(--gold);margin-bottom:6px}
+    .location{
+      display:grid;grid-template-columns:1fr 1.1fr;gap:22px;align-items:stretch
+    }
+    .map{
+      min-height:340px;border:0;width:100%;border-radius:20px;
+      filter:grayscale(.15) contrast(1.05);
+    }
+    .info{
+      display:flex;flex-direction:column;justify-content:center;
+      background:var(--panel);border:1px solid #252525;border-radius:20px;padding:32px
+    }
+    .info .big{font-size:25px;font-weight:800;margin-bottom:8px}
+    .info p{color:var(--muted)}
+    footer{
+      border-top:1px solid #222;padding:30px 0;color:#8f8a82;text-align:center;font-size:14px
+    }
+    @media(max-width:760px){
+      .links{display:none}
+      .hero{min-height:72vh}
+      .grid,.location{grid-template-columns:1fr}
+      section{padding:58px 0}
+      .map{min-height:300px}
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap nav-inner">
+      <div class="brand"><span>GÜNEY</span> KEBAP HAUS</div>
+      <div class="links">
+        <a href="#ueber-uns">Über uns</a>
+        <a href="#menu">Speisekarte</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <img class="logo" src="logo.png" alt="Güney Kebap Haus Logo">
+      <div class="eyebrow">Burgstraße 71 · Eppstein</div>
+      <h1>Guter Geschmack.<br>Zurück in Eppstein.</h1>
+      <p class="lead">Güney Kebap Haus – frisch, herzhaft und mit echter Gastronomie-Erfahrung. Wir freuen uns darauf, Sie bald bei uns begrüßen zu dürfen.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#kontakt">Anfahrt</a>
+        <a class="btn secondary" href="#menu">Speisekarte</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="ueber-uns">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Willkommen bei Güney</h2>
+          <p>Traditioneller Kebap-Geschmack in moderner Atmosphäre.</p>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h3>Frisch zubereitet</h3>
+            <p>Unsere Gerichte werden frisch und mit sorgfältig ausgewählten Zutaten zubereitet.</p>
+          </div>
+          <div class="card">
+            <h3>Mit Erfahrung</h3>
+            <p>Gastronomie ist unser Handwerk. Qualität, Sauberkeit und guter Service stehen im Mittelpunkt.</p>
+          </div>
+          <div class="card">
+            <h3>Mitten in Eppstein</h3>
+            <p>Direkt in der Burgstraße – zentral gelegen und nur wenige Schritte von der Altstadt entfernt.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Unsere Speisekarte</h2>
+          <p>Die vollständige Speisekarte folgt zur Eröffnung.</p>
+        </div>
+        <div class="grid">
+          <div class="card menu-card">
+            <strong>Döner & Dürüm</strong>
+            <p>Klassiker frisch für Sie zubereitet.</p>
+          </div>
+          <div class="card menu-card">
+            <strong>Tellergerichte</strong>
+            <p>Herzhafte Kombinationen mit Beilagen und Salat.</p>
+          </div>
+          <div class="card menu-card">
+            <strong>Snacks & Getränke</strong>
+            <p>Passend für den kleinen Hunger oder als Ergänzung.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Besuchen Sie uns</h2>
+          <p>Güney Kebap Haus in Eppstein.</p>
+        </div>
+        <div class="location">
+          <div class="info">
+            <div class="big">Güney Kebap Haus</div>
+            <p><strong>Adresse:</strong><br>Burgstraße 71<br>65817 Eppstein</p>
+            <p><strong>Telefon:</strong><br>Wird noch eingetragen</p>
+            <p><strong>Öffnungszeiten:</strong><br>Werden zur Eröffnung bekannt gegeben</p>
+            <div class="buttons" style="justify-content:flex-start;margin-top:8px">
+              <a class="btn primary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Burgstra%C3%9Fe+71%2C+65817+Eppstein">Route öffnen</a>
+            </div>
+          </div>
+          <iframe class="map"
+            src="https://www.google.com/maps?q=Burgstra%C3%9Fe%2071%2C%2065817%20Eppstein&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Güney Kebap Haus Standort">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Güney Kebap Haus · Eppstein</div>
+  </footer>
+</body>
+</html>
